@@ -1,0 +1,1 @@
+worker: python mawaqit_telegram_bot.py
